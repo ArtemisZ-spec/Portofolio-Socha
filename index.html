@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Pinsta: pin peniti dan sticker custom foto. Pesan gampang lewat WhatsApp.">
+<meta name="color-scheme" content="light dark">
+<title>Pinsta – Tempel Tawa Bawa Cerita</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📌</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="tema" id="tema" type="button" aria-label="Ganti tema terang/gelap">🌙</button>
+
+<header class="hero">
+  <h1 class="logo" id="logo" title="Colek aku!">Pinsta</h1>
+  <p class="sub">Tempel Tawa Bawa Cerita</p>
+  <a class="scroll" href="#katalog">Lihat katalog ↓</a>
+</header>
+
+<main>
+  <section class="katalog" id="katalog">
+    <h2>Katalog Pinsta</h2>
+    <div class="alat">
+      <div class="tabs" role="tablist" aria-label="Kategori">
+        <button class="tab" role="tab" data-kat="all" aria-selected="true">ALL</button>
+        <button class="tab" role="tab" data-kat="sticker" aria-selected="false">Sticker</button>
+        <button class="tab" role="tab" data-kat="pin" aria-selected="false">Pin</button>
+      </div>
+      <input class="cari" id="cari" type="search" placeholder="Cari pin atau sticker…" aria-label="Cari produk">
+    </div>
+    <div class="grid" id="grid">
+      <button class="kartu" data-kategori="pin">
+        <div class="foto"><img src="img/pin-5-8cm.jpg" alt="Pin 5.8 cm" loading="lazy"></div>
+        <div class="info">
+          <h3>Pin 5.8 cm</h3>
+          <span class="harga">Rp10.000</span>
+        </div>
+        <span class="desc" hidden>Pin Peniti berukuran 5.8cm. Foto custom lewat tombol pemesanan di bawah. Revisi gambar dalam pin maksimal 3 kali.</span>
+      </button>
+      <button class="kartu" data-kategori="pin">
+        <div class="foto"><img src="img/pin-4-4cm.jpg" alt="Pin 4.4 cm" loading="lazy"></div>
+        <div class="info">
+          <h3>Pin 4.4 cm</h3>
+          <span class="harga">Rp8.000</span>
+        </div>
+        <span class="desc" hidden>Pin Peniti berukuran 4.4cm. Foto custom lewat tombol pemesanan di bawah. Revisi gambar dalam pin maksimal 3 kali.</span>
+      </button>
+      <button class="kartu" data-kategori="sticker">
+        <div class="foto"><img src="img/sticker-bontak.jpg" alt="Sticker Bontak" loading="lazy"></div>
+        <div class="info">
+          <h3>Sticker Bontak</h3>
+          <span class="harga">Rp2.000</span>
+        </div>
+        <span class="desc" hidden>Sticker bontak cocok untuk logo jualan. Ukuran 5 cm, custom foto lewat tombol pemesanan di bawah.</span>
+      </button>
+      <button class="kartu" data-kategori="sticker">
+        <div class="foto"><img src="img/sticker-craft.jpg" alt="Sticker Craft" loading="lazy"></div>
+        <div class="info">
+          <h3>Sticker Craft</h3>
+          <span class="harga">Rp2.000</span>
+        </div>
+        <span class="desc" hidden>Sticker craft ukuran 5 cm. Custom foto lewat tombol pemesanan di bawah.</span>
+      </button>
+    </div>
+    <p class="kosong" id="kosong" hidden>Yah, nggak ketemu. Coba kata lain!</p>
+  </section>
+
+  <section class="cara" aria-labelledby="cara-judul">
+    <h2 id="cara-judul">Cara pesan</h2>
+    <ol>
+      <li><strong>Pilih produk</strong>Klik produk di katalog, lalu tekan "Pesan via WhatsApp".</li>
+      <li><strong>Kirim fotomu</strong>Kirim foto yang mau dicetak ke admin lewat chat WhatsApp.</li>
+      <li><strong>Cek desain</strong>Revisi gambar pin maksimal 3 kali sebelum dicetak.</li>
+    </ol>
+  </section>
+</main>
+
+<section class="detail" id="detail" role="dialog" aria-modal="true" aria-labelledby="d-nama" aria-label="Detail produk">
+  <div class="detail-isi">
+    <button class="balik" id="balik" type="button">← Kembali</button>
+    <div class="detail-grid">
+      <div class="foto"><img id="d-foto" alt=""></div>
+      <div>
+        <span class="kat" id="d-kat"></span>
+        <h2 id="d-nama"></h2>
+        <span class="harga" id="d-harga"></span>
+        <p id="d-desc"></p>
+        <a class="pesan" id="d-pesan" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <h2>Hubungi kami</h2>
+  <ul class="kontak">
+   
+    <li><a id="f-wa" href="">WhatsApp:0812-3738-2690 </a></li>
+    <li><a id="f-email" href="">Email:bhanusocistha@gmail.com </a></li>
+  </ul>
+  <p class="hak">© Web Katalog Socha</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
